@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tutoring with Me</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #2563eb;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2563eb;
+    }
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    form {
+      display: grid;
+      gap: 15px;
+    }
+    input, select, textarea, button {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1e4ed8;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Book a Tutoring Lesson</h1>
+    <p>Learn with me – simple, affordable, and effective</p>
+  </header>
+
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      Hi! I’m a dedicated student tutor. I’m proud to have won the
+      <strong>Jack Petchey Award</strong> and I’m in the
+      <strong>top set for all my subjects</strong>.
+      I explain things clearly and keep lessons friendly and focused.
+      I am currently in <strong>Year 7</strong> and I tutor students in
+      <strong>Year 6 and below</strong>.
+    </p>
+
+    <h2>Lesson Details</h2>
+    <p class="price">£10 for 30 minutes</p>
+    <p>Subjects I tutor:</p>
+    <ul>
+      <li>Maths</li>
+      <li>English</li>
+      <li>Biology</li>
+    </ul>
+
+    <h2>Book Now</h2>
+    <form action="mailto:wadan.javany@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Student Name" placeholder="Student Name" required />
+      <input type="email" name="Email" placeholder="Parent/Student Email" required />
+      <select name="Subject" required>
+        <option value="">Select Subject</option>
+        <option>Maths</option>
+        <option>English</option>
+        <option>Biology</option>
+      </select>
+      <input type="date" name="Date" required />
+      <input type="time" name="Time" required />
+      <textarea name="Notes" rows="4" placeholder="Anything I should know?"></textarea>
+      <button type="submit">Request Booking</button>
+    </form>
+
+    <p style="margin-top:15px; font-size:14px; color:#555;">
+      <strong>Parent permission required:</strong>
+      As I am under 18, all lessons must be approved by a parent or guardian.
+      Payment and confirmation will be arranged with a parent/guardian after the booking request.
+    </p>
+  </div>
+
+  <footer>
+    © 2025 Tutoring with Me
+  </footer>
+</body>
+</html>
